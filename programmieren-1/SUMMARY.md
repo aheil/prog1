@@ -22,7 +22,7 @@
   * [Handout](week-06/handout.md)  
   * [Exercises](week-06/exercises.md)  
   * [Homework](week-06/homework.md)    
-* [Week 07](week-06/README.md)
+* [Week 07](week-07/README.md)
   * [Handout](week-07/handout.md)
   * [Handout (DE)](week-07/handout-de.md)
   * [Exercises](week-07/exercises.md)
